@@ -62,7 +62,7 @@ During the development of this application, several fundamental Object-Oriented 
 - **Abstraction:** Using the abstract `Pengguna` class and interfaces to define user behaviors.
 - **Polymorphism:** Implementing the `getRole()` method in subclasses and implementing interfaces according to each user's specific requirements.
 
-## Group 5 Members
+## Group Members
 
 | Name | Student ID |
 |---|---|
